@@ -17,5 +17,5 @@ For multiplayer usage, use the following steps:
 4. All players generate the modified map.
 5. The host selects the modified map.
 6. All other players refresh (F5).
-7. Repeat 4 to 6 for additional modifications.
+7. Repeat 4 to 6 for additional modifications (optional).
 8. Ready up and play!
