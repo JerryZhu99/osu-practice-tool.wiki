@@ -5,6 +5,8 @@ To start the application:
 3. Start osu-ar-tool.
 4. Change the current map in osu!.
 
+Important: Do not run more than one instance of this tool at the same time.
+
 ### Actions
 
 While in game, you can do the following actions. These will generate an .osz file and place it in your Songs directory. Press `F5` after each to refresh.
