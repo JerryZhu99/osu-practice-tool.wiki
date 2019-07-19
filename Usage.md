@@ -9,12 +9,16 @@ To start the application:
 
 While in game, you can do the following actions. These will generate an .osz file and place it in your Songs directory. Press `F5` after each to refresh.
 
+#### Changing ApproachRate
+
 To generate a map with a modified ApproachRate (AR) for the currently selected map:
 
 * For AR 0 to AR 9, press `Alt-<X>` where `<X>` is the number corresponding to the target AR.
     * e.g. `Alt-5` generates an AR 5 version of the current map.
 * Press `Alt-T` for AR 10.
 * Commands will do nothing if the map AR is already the target AR.
+
+#### Change gameplay speed
 
 To generate a map with a modified playback rate for the currently selected map:
 
@@ -26,4 +30,18 @@ To generate a map with a modified playback rate for the currently selected map:
     * This negates the effect of the DoubleTime mod.
 * Note: This may take some time, especially for longer maps.
 * Note: This will generate an `audio.mp3` file in the project directory. This can be deleted afterwards.
+
+#### Remove all SliderVelocity (SV) changes (osu!mania)
+
+To generate a map with no SV changes for the current map:
+
+* Press `Alt-V` 
+    * This may not work for maps with extreme SV changes.
+
+#### Remove all Long Notes (LNs) (osu!mania)
+
+To generate a map with all LNs replaced with regular notes:
+
+* Press `Alt-L`
+
 
