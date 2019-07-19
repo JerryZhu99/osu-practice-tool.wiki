@@ -24,11 +24,11 @@ To generate a map with a modified ApproachRate (AR) for the currently selected m
 
 To generate a map with a modified playback rate for the currently selected map:
 
-* Press `Alt-Shift-1` to `Alt-Shift-4` for rates 1.1x to 1.4x
-* Press `Alt-Shift-5` to `Alt-Shift-9` for rates 0.5x to 0.9x
-* Press `Alt-Shift-H` for the rate 1.33x
+* Press `Alt-Shift-1` to `Alt-Shift-4` for rates 1.1x to 1.4x.
+* Press `Alt-Shift-5` to `Alt-Shift-9` for rates 0.5x to 0.9x.
+* Press `Alt-Shift-H` for the rate 1.33x.
     * This negates the effect of the HalfTime mod.
-* Press `Alt-Shift-D` for the rate 0.66x
+* Press `Alt-Shift-D` for the rate 0.66x.
     * This negates the effect of the DoubleTime mod.
 * Note: This may take some time, especially for longer maps.
 * Note: This will generate an `audio.mp3` file in the project directory. This can be deleted afterwards.
@@ -37,13 +37,13 @@ To generate a map with a modified playback rate for the currently selected map:
 
 To generate a map with no SV changes for the current map:
 
-* Press `Alt-V` 
-    * This may not work for maps with extreme SV changes.
+* Press `Alt-V`.
+* Note: This may not work for maps with highly variable bpm.
 
 #### Remove all Long Notes (LNs) (osu!mania)
 
 To generate a map with all LNs replaced with regular notes:
 
-* Press `Alt-L`
+* Press `Alt-L`.
 
 
