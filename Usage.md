@@ -2,7 +2,7 @@ To start the application:
 
 1. Start osu!.
 2. Start StreamCompanion.
-3. Start osu-ar-tool.
+3. Start osu-practice-tool.
 4. Change the current map in osu!.
 
 Important: Do not run more than one instance of this tool at the same time.
