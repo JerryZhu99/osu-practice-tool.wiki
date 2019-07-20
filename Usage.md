@@ -11,14 +11,18 @@ Important: Do not run more than one instance of this tool at the same time.
 
 While in game, you can do the following actions. These will generate an .osz file and place it in your Songs directory. Press `F5` after each to refresh.
 
-### Changing ApproachRate
+### Changing ApproachRate, CircleSize, OverallDifficulty, and HPDrainRate
 
-To generate a map with a modified ApproachRate (AR) for the currently selected map:
+To generate a map with a modified CircleSize (CS), ApproachRate (AR), OverallDifficulty (OD), or HPDrainRate (HP) for the currently selected map:
 
-* For AR 0 to AR 9, press `Alt-<X>` where `<X>` is the number corresponding to the target AR.
-    * e.g. `Alt-5` generates an AR 5 version of the current map.
-* Press `Alt-T` for AR 10.
-* Commands will do nothing if the map AR is already the target AR.
+* Press `Alt-<O>-<X>` where <O> is one of C, A, O, H corresponding to CS, AR, OD, and HP and `<X>` is the number corresponding to the target AR.
+    * For CS10, AR10, etc. Alt-<O>-T. 
+    * If defined in the options, Alt-<O>-U generates a map with the custom difficulty.
+    * e.g. `Alt-A-5` generates an AR5 version of the current map.
+    * e.g. `Alt-C-8` generates an CS8 version of the current map.
+    * e.g. `Alt-O-T` generates an OD10 version of the current map.
+    * e.g. `Alt-H-U` generates an HP1.4 version of the current map if custom HP is set to 1.4.
+* Commands will do nothing if the map difficulty is already the target setting.
 
 ### Change gameplay speed
 
@@ -30,8 +34,10 @@ To generate a map with a modified playback rate for the currently selected map:
     * This negates the effect of the HalfTime mod.
 * Press `Alt-Shift-D` for the rate 0.66x.
     * This negates the effect of the DoubleTime mod.
+* If defined in the options, Alt-Shift-U generates a map with the custom rate.
+* If change pitch with rate is set in the options, the pitch will be shifted (like with the NightCore mod).
+* Note: Multiple rates can be generated at once, though the status text will not reflect this.
 * Note: This may take some time, especially for longer maps.
-* Note: This will generate an `audio.mp3` file in the project directory. This can be deleted afterwards.
 
 ### Remove all SliderVelocity (SV) changes (osu!mania)
 
