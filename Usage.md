@@ -44,6 +44,7 @@ To generate a map with a modified playback rate for the currently selected map:
 To generate a map with no SV changes for the current map:
 
 * Press `Alt-V`.
+* This will do nothing if the map difficulty name contains "No SVs".
 * Note: This may not work for maps with highly variable bpm (e.g. 0 or Infinity).
 
 ### Remove all Long Notes (LNs) (osu!mania)
@@ -51,5 +52,6 @@ To generate a map with no SV changes for the current map:
 To generate a map with all LNs replaced with regular notes:
 
 * Press `Alt-L`.
+* This will do nothing if the map difficulty name contains "No LNs".
 
 
