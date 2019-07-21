@@ -32,7 +32,7 @@ To generate a map with a modified playback rate for the currently selected map:
 * Press `Alt-Shift-5` to `Alt-Shift-9` for rates 0.5x to 0.9x.
 * Press `Alt-Shift-H` for the rate 1.33x.
     * This negates the effect of the HalfTime mod.
-* Press `Alt-Shift-D` for the rate 0.66x.
+* Press `Alt-Shift-D` for the rate 0.67x.
     * This negates the effect of the DoubleTime mod.
 * If defined in the options, `Alt-Shift-U` generates a map with the custom rate.
 * If change pitch with rate is set in the options, the pitch will be shifted (like with the NightCore mod).
