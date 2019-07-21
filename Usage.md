@@ -16,7 +16,7 @@ While in game, you can do the following actions. These will generate an .osz fil
 To generate a map with a modified CircleSize (CS), ApproachRate (AR), OverallDifficulty (OD), or HPDrainRate (HP) for the currently selected map:
 
 * Press `Alt-<O>-<X>` where `<O>` is one of C, A, O, H corresponding to CS, AR, OD, and HP and `<X>` is the number corresponding to the target AR.
-    * For CS10, AR10, etc. `Alt-<O>-T`. 
+    * For CS10, AR10, etc. press `Alt-<O>-T`. 
     * If defined in the options, `Alt-<O>-U` generates a map with the custom difficulty.
     * e.g. `Alt-A-5` generates an AR5 version of the current map.
     * e.g. `Alt-C-8` generates an CS8 version of the current map.
