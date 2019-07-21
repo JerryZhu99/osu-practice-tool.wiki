@@ -44,7 +44,7 @@ To generate a map with a modified playback rate for the currently selected map:
 To generate a map with no SV changes for the current map:
 
 * Press `Alt-V`.
-* Note: This may not work for maps with highly variable bpm.
+* Note: This may not work for maps with highly variable bpm (e.g. 0 or Infinity).
 
 ### Remove all Long Notes (LNs) (osu!mania)
 
