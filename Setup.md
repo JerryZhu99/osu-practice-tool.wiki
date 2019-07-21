@@ -9,6 +9,6 @@ This tool uses data from StreamCompanion to locate .osu files and place generate
 1. Install any missing requirements.
 2. Add the following pattern to "Output patterns" in StreamCompanion's settings and hit "Save":
     - File/Command name: `file`
-    - Save Event: `All`
+    - Save Event: `Listening` (or `All`)
     - Formatting: `!OsuFileLocation!`
     - Also check the `Enable TCP output of patterns` box at the bottom.
