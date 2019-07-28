@@ -39,6 +39,36 @@ To generate a map with a modified playback rate for the currently selected map:
 * Note: Multiple rates can be generated at once, though the status text will not reflect this.
 * Note: This may take some time, especially for longer maps.
 
+### Copy a map to a separate folder
+
+* Press `Alt-Shift-C`.
+* This is useful if you wish to avoid placing generated maps in the same folder.
+
+### Add 100 combo to the start of a map
+
+To generate an map with 100 zero-duration spinners added 1 second before the first hit object:
+
+* Press `Alt-F`.
+* Spinners with zero duration are completed automatically.
+* Using this on a map with this already applied will add 100 more spinners.
+
+### Split a map by bookmarks
+
+To split the hit objects of a map to separate difficulties, defined by bookmark times:
+
+* Edit the map, placing bookmarks where you want to split the map.
+* Rename the difficulty name to have "(Split)" at the end.
+* Select the map in song selection and press `Alt-P`.
+
+This will generate `# of bookmarks + 1` difficulties.
+
+### Split a map by bookmarks adding combo.
+
+* Follow the same steps as above.
+* Press `Alt-Shift-P` instead of `Alt-P`.
+
+This will generate `# of bookmarks + 1` difficulties, with spinners added equal to the max combo before the section.
+
 ### Remove all SliderVelocity (SV) changes (osu!mania)
 
 To generate a map with no SV changes for the current map:
